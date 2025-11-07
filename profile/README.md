@@ -1,24 +1,25 @@
-![ISL Logo](ISL_dark.png#gh-dark-mode-only)
-![ISL Logo](ISL_light.png#gh-light-mode-only)
+<p align="center">
+    <img src="AIIC_dark.jpeg#gh-dark-mode-only">
+</p>
+<p align="center">
+    <img src="AIIC_light.jpeg#gh-light-mode-only">
+</p>
 
-The core focus of the Intelligent Systems Lab (ISL www.intelsyslab.com) is to develop intelligent systems integrated enabling technologies. We adopt the definition of Enabling Technologies as "Innovations and/or methodologies that, alone or combined with associated technologies, provides means to generate giant leaps in performance and capabilities or drive radical changes in user or cultural capabilities." Our research, development and implementation process involves:
 
-Generating novel knowledge and theories, and disseminating them to the scientific community for feedback
-1. Implementing theories as prototypical systems and conducting in-situ studies
-2. Working with stakeholders to deploy prototypes in real-world scenarios, monitoring outcomes and collecting data
-3. Refining technologies and disseminating information to the wider public about their purpose, capabilities, and limitations while partnering with incubators for sector-specific applications
-4. Partnering with multilateral organizations and national policy bodies to provide technical expertise and generate evidence-based policies
+# Overview
+The Artificial Intelligence Innovation Centre ([www.aiicentre.com](www.aiicentre.com)) is the Caribbean's first and largest centre dedicated to advancing research, capacity building, commercialisation, and policy and governance in the field of Artificial Intelligence (AI). Established at The University of the West Indies, St. Augustine the AIIC currently partners with 20+ institutions, houses 50+ members and hosts over 35+ projects.
 
-In the minor case, ISL partners with private institutions and organizations to service their AI, robotic, workshop and training needs. These initiatives are operated primarily with the Department of Electrical and Computer Engineering, the University of the West Indies, St Augustine. To track the development of our projects we adopt the Technology Readiness Level definitions and assumptions found [here](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/). Some of our projects are distributed as open-source under the attribution-noncommercial-sharealike license unless or otherwise stated.
+The AIIC's work spans both core AI research and development, including advancements in AI theory, hardware, and software systems. Applied AI, addressing challenges across domains such as robotics, cybersecurity, energy, sustainability, climate resilience, agriculture, and the digital humanities.
 
-## Staff
-The ISL comprises a core group of academic and industry experts. Partnerships with for-profit institutions are established through the signing of Memoranda of Understanding (MoUs). Currently, the ISL has academic partnerships with researchers from Tallinn University in Estonia, Brandenburg University in Germany, Rutgers University in USA, and Kyungpook National University in South Korea.
+As a multidisciplinary centre, the AIIC also leads initiatives in AI policy, governance, and ethics, as well as AI and society, exploring intersections with education, finance, environment and culture. The Centre is committed to building capacity in AI through degree programmes, short course offerings, and hands-on research experiences.
 
-## Core Technologies
-ISL is currently focused on developing the following intelligent-systems integrated enabling technologies:
-1. Artificial Intelligence: Generation of mathematical theories and algorithms, their practical implementation into software and the construction of hardware processing systems
-2. Autonomous Systems: The study of control theory and advanced decision systems and their applications to robotics, industrial, energy and software systems
-3. Cold Atmospheric Plasma Systems: Research and design of novel cold atmospheric plasma systems in feedback with applications to chemical production, agriculture, food processing and water treatment.
+Beyond academia, the AIIC actively contributes to developing the regional AI ecosystem, supporting governments, industries, and organisations across the Caribbean in their AI adoption and transformation journeys, helping to ensure that the benefits of AI are inclusive, sustainable, and relevant.
 
-## Information Dissemination
-The ISL disseminates information through scientific publications, technical reports, conferences, seminars and social media.
+
+# Strategic Objectives
+1.	Driving cutting-edge research in artificial intelligence, intelligent systems, and enabling technologies by fostering innovation and multi-disciplinary collaboration, developing safe and impactful applications, and contributing to global intellectual leadership.
+2.	Shaping and guiding regional policy through research-driven insights, targeted education, public discourse, and academic symposia/conferences.
+3.	Serving as a strategic outreach and innovation hub that connects UWI’s resources to regional and international technology industries through consulting, pilot projects, multimedia engagement, and technical services.
+4.	Generating revenue for the UWI through product and service commercialisation, training and research activities. 
+5.	Establishing a robust, sustainable, commercialisation and innovation-driven research agenda through partnerships, competitive grants, regional and international collaborations.
+6.	Partnering with the UWI’s faculties and departments for the creation of educational programmes that integrate or develop AI. 
