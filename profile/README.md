@@ -1,8 +1,8 @@
 <p align="center">
-    <img src="AIIC_dark.jpeg#gh-dark-mode-only">
+    <img src="aiic-logo-white-25per.png#gh-dark-mode-only">
 </p>
 <p align="center">
-    <img src="AIIC_light.jpeg#gh-light-mode-only">
+    <img src="aiic-logo-black-25per.png#gh-light-mode-only">
 </p>
 
 
